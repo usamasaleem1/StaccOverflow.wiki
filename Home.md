@@ -4,9 +4,7 @@
 - Divided the team in 2 sub teams: 1 backend, 1 frontend
 
 # Metting 2: 01 Oct. 2021
-- pb working locally w database
-- MAc pb connecting database
-- fixed for usama
-- ali not yet
+- Switched to laravel (from NestJS)
+- Showed the team how to install and configure the environment
+- fixed issues for Mac users
 - getting familiar with Laravel https://laracasts.com/series/laravel-8-from-scratch
-- Switched to laravel
