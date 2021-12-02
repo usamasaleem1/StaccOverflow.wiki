@@ -33,5 +33,5 @@
 - Finish testing (Travis)
 
 # Meeting 9: 01 Dec. 2021
--Travis Ci, issues with testing
--review the project
+- Travis Ci, issues with testing
+- review the project
